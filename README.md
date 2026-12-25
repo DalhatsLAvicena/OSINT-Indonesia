@@ -25,15 +25,20 @@ I often see country-specific online resources in investigative journalism report
 - [West Java Data Portal ](https://opendata.jabarprov.go.id/id)
 - [Easte Java Data Portal](https://pusdatin.gubernurjawatimur.com/)
 
-## Environment 
-- [Central Geospatial Authority](https://geoportal.big.go.id/#/katalog)
+## Geography
+- [Central Geospatial Authority](https://tanahair.indonesia.go.id/portal-web/) : Contains data for maps such as DEM as well as links to regional geospatial authority portal. Login needed. 
 - [Indonesian Geospatial Data](https://geospatial.com/country_profiles/indonesia/)
 - [Old Indonesian Maps](https://www.oldmapsonline.org/en/Indonesia#position=4.2548/-2.53/118&year=1850)
-- [Central Authority of Climate and Geophysics](https://cuaca.bmkg.go.id/)
+- [Peta Nusa (Island Map)](https://www.petanusa.web.id/) : A community based data portal that lets you download Indonesian GeoJSON down to _kelurahan_ (subdistrict) level.
+- [Ingeos](https://ingeos.co/) : Private map services that provides Indonesian map layers (OSM Street, Sentinel-2, DEM, Disasters Report) for free. Some features such as minimum wage and disasters risk index are paid. It has minigames too.
+- [Indonesia Geospasial](https://www.indonesia-geospasial.com/) : A community that provides mapping and remote sensing services for Indonesia with some free contents (GeoJSON, DEM, and shapefiles) including tutorial. 
 
-## Disasters
+### Disasters
 - [Indonesia's Disasters Information](https://gis-gita.github.io/GIS-BENCANA/)
-- [Indonesian Flood Records](https://banjir.net/data-banjir.html)
+- [Flood Dataset](https://banjir.net/) : Contains flood events in Indonesia, as well as flooded properties and injuries statistics.
+- [INARISK](https://inarisk.bnpb.go.id/) : Disaster risk index dashboard for Indonesia as well as well as disasters events and vulnerable population. 
+### Weather
+- [Central Authority of Climate and Geophysics](https://cuaca.bmkg.go.id/) : Contains Indonesia's weather data, from rain predictions, rainfall, extreme weather warning and surface temperature.
 
 ## Legal
 - [AHU - General Law Administration Records](https://ahu.go.id/)

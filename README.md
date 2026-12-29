@@ -6,7 +6,7 @@ I often see country-specific online resources in investigative journalism report
 
 ## Community & Individual Projects
 _Data portal made by a community or individual to summarizes Indonesia's data_
-- [Benang Merah (Red Thread) Wiki] : A map that contains Indonesian figures, corporates and parties which explain their connection. Started and managed by Danushka (Dan) A. ([LinkedIn profile](https://www.linkedin.com/in/danushkaadikari/)) 
+- [Benang Merah (Red Thread) Wiki](https://benmer.wiki/) : A map that contains Indonesian figures, corporates and parties which explain their connection. Started and managed by Danushka (Dan) A. ([LinkedIn profile](https://www.linkedin.com/in/danushkaadikari/)) 
 
 ## General Knowledge
 - [Indonesian Provinces](https://www.mapsofworld.com/indonesia/provinces/)

@@ -4,6 +4,10 @@ Collection of online research resources for Indonesia, inspired by [OSINT for Co
 
 I often see country-specific online resources in investigative journalism reports, but I rarely came across resources specifically made for Indonesia. As an Indonesian, I feel obligated to collect online resources to help journalists, investigators, and academics who are researching Indonesian subjects. 
 
+## Community & Individual Projects
+_Data portal made by a community or individual to summarizes Indonesia's data_
+- [Benang Merah (Red Thread) Wiki] : A map that contains Indonesian figures, corporates and parties which explain their connection. Started and managed by Danushka (Dan) A. ([LinkedIn profile](https://www.linkedin.com/in/danushkaadikari/)) 
+
 ## General Knowledge
 - [Indonesian Provinces](https://www.mapsofworld.com/indonesia/provinces/)
 - [Indonesian Government Entities and Officials](https://setkab.go.id/profil-kabinet/)
